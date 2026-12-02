@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<style>*{box-sizing:border-box}html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+</head>
+<body>
+<title>Дорожная карта NEVA TOWERS · дизайн</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one technical sheet — паспорт объекта, затем график-гант, затем разделы по потокам работ */
+:root{
+  --bg:#f3f4f2; --paper:#ffffff; --ink:#1d2329; --muted:#5d6770; --line:#d6dad8;
+  --us:#2f5fa8; --us-soft:#dbe5f4;
+  --des:#b5762a; --des-soft:#f3e4cf;
+  --mkt:#6b4fa0; --mkt-soft:#e6dff2;
+  --rev:#8a949c; --rev-soft:#e9ecee;
+  --money:#2e7d5b; --money-soft:#d9eee4;
+  --warn:#b23b2e; --warn-soft:#f6dedb;
+  --off:#eceeed;
+  --f-display:"Unbounded","Golos Text",system-ui,sans-serif;
+  --f-body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --day:15px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#15191d; --paper:#1d2227; --ink:#e6e9ec; --muted:#9aa4ad; --line:#323a41;
+  --us:#7fa6e6; --us-soft:#23344d; --des:#e0a55c; --des-soft:#43331d;
+  --mkt:#b59ae6; --mkt-soft:#352b49; --rev:#8d979f; --rev-soft:#2a3136;
+  --money:#6cc79d; --money-soft:#1d3a2e; --warn:#f08a7c; --warn-soft:#46231f; --off:#22282d;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#15191d; --paper:#1d2227; --ink:#e6e9ec; --muted:#9aa4ad; --line:#323a41;
+  --us:#7fa6e6; --us-soft:#23344d; --des:#e0a55c; --des-soft:#43331d;
+  --mkt:#b59ae6; --mkt-soft:#352b49; --rev:#8d979f; --rev-soft:#2a3136;
+  --money:#6cc79d; --money-soft:#1d3a2e; --warn:#f08a7c; --warn-soft:#46231f; --off:#22282d;
+  color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1,h2{font-family:var(--f-display);font-weight:600;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.2rem);line-height:1.15}
+h2{font-size:1.12rem}
+h3{font-size:.98rem;margin:0;font-weight:600}
+p{margin:0}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px clamp(16px,2.5vw,28px);display:flex;flex-direction:column;gap:16px;min-width:0}
+header.top{display:flex;flex-direction:column;gap:14px}
+.lede{color:var(--muted);max-width:70ch}
+.passport{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border:1px solid var(--line);border-radius:6px;background:var(--paper);overflow:hidden}
+.passport div{padding:12px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:2px;min-width:0}
+.passport b{font-size:1.02rem;font-weight:600}
+.passport span.k{font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.passport small{color:var(--muted);font-size:.8rem}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.person{border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;border-top:4px solid var(--c)}
+.person ul{margin:0;padding-left:18px;color:var(--ink)}
+.person li{margin:2px 0}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--cs);color:var(--c);white-space:nowrap}
+.tag::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--c)}
+.c-us{--c:var(--us);--cs:var(--us-soft)} .c-des{--c:var(--des);--cs:var(--des-soft)}
+.c-mkt{--c:var(--mkt);--cs:var(--mkt-soft)} .c-rev{--c:var(--rev);--cs:var(--rev-soft)}
+.c-money{--c:var(--money);--cs:var(--money-soft)} .c-joint{--c:var(--us);--cs:var(--des-soft)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:.82rem;color:var(--muted)}
+/* Gantt */
+.gantt-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+.gantt{display:grid;grid-template-columns:230px auto;min-width:max-content;font-size:.82rem}
+.g-label{position:sticky;left:0;background:var(--paper);z-index:2;padding:0 10px;display:flex;align-items:center;border-bottom:1px solid var(--line);border-right:1px solid var(--line);height:30px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g-label.grp{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--bg)}
+.g-track{position:relative;height:30px;border-bottom:1px solid var(--line)}
+.g-track.grp{background:var(--bg)}
+.g-head{height:46px}
+.g-head .g-label{height:46px}
+.cal{position:absolute;inset:0;display:flex}
+.cal i{flex:0 0 var(--day);border-right:1px solid color-mix(in srgb,var(--line) 45%,transparent)}
+.cal i.off{background:var(--off)}
+.cal i.mon{border-left:1px solid var(--line)}
+.dhead{position:absolute;inset:0;display:flex}
+.dhead span{flex:0 0 var(--day);font-family:var(--f-mono);font-size:.62rem;color:var(--muted);text-align:center;padding-top:24px}
+.dhead span.off{color:color-mix(in srgb,var(--muted) 55%,transparent)}
+.mhead{position:absolute;top:4px;font-family:var(--f-mono);font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.bar{position:absolute;top:7px;height:16px;border-radius:3px;background:var(--c);z-index:1}
+.bar.rev{background:repeating-linear-gradient(135deg,var(--rev) 0 2px,transparent 2px 5px);border:1px solid var(--rev)}
+.bar.chk{background:var(--cs);border:1px dashed var(--c)}
+.ms{position:absolute;top:8px;width:13px;height:13px;transform:translateX(1px) rotate(45deg);background:var(--c);z-index:1;border:2px solid var(--paper)}
+.endline{position:absolute;top:0;bottom:0;width:2px;background:var(--warn);z-index:1}
+/* tables */
+.tscroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;white-space:nowrap}
+td.num,th.num{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+td.d{font-family:var(--f-mono);font-size:.82rem;white-space:nowrap}
+tr.total td{font-weight:600;border-bottom:none}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.cols>*{min-width:0}
+ol.steps,ul.checks{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+ol.steps li{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:baseline}
+ol.steps .d{font-family:var(--f-mono);font-size:.82rem;color:var(--mkt);font-weight:600}
+ul.checks li{padding-left:24px;position:relative}
+ul.checks li::before{content:"";position:absolute;left:2px;top:.45em;width:11px;height:11px;border:2px solid var(--us);border-radius:2px}
+.layers{display:flex;flex-wrap:wrap;gap:6px}
+.layers span{font-size:.8rem;padding:3px 10px;border-radius:4px;border:1px solid var(--mkt);color:var(--mkt);background:var(--mkt-soft)}
+.note{font-size:.86rem;color:var(--muted)}
+.q{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.q:last-child{border-bottom:none}
+.q .n{font-family:var(--f-mono);color:var(--muted)}
+.q .who{font-size:.78rem;font-weight:600;color:var(--des);white-space:nowrap}
+.risk{display:flex;flex-direction:column;gap:10px}
+.risk div{border-left:3px solid var(--warn);background:var(--warn-soft);padding:10px 14px;border-radius:0 4px 4px 0}
+.rule{border:1px solid var(--money);background:var(--money-soft);border-radius:6px;padding:12px 16px;font-weight:500}
+footer{color:var(--muted);font-size:.8rem}
+@media (max-width:640px){.gantt{grid-template-columns:150px auto}.q{grid-template-columns:24px 1fr}.q .who{grid-column:2}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow">ООО «Строй Онлайн» · внутренний документ для нас и партнёра</span>
+    <h1>Дорожная карта: дизайн-проект NEVA TOWERS, 26 этаж</h1>
+    <p class="lede">Кто что делает, к какому сроку и когда приходят и уходят деньги по договору на дизайн-проект № 0212-1. Творческая часть у дизайнера на подряде, техническая у нас. Сроки взяты из графика договора (Приложение № 1): начало 07.12.2026, окончание до 30.01.2027.</p>
+  </header>
+
+  <section class="passport" aria-label="Ключевые параметры">
+    <div><span class="k">Договор</span><b>№ 0212-1</b><small>подписание 03.12.2026</small></div>
+    <div><span class="k">Дизайн-проект</span><b class="mono">152 м²</b><small>по Схеме границ к ТЗ</small></div>
+    <div><span class="k">Сканирование</span><b class="mono">592 м²</b><small>границы всех работ</small></div>
+    <div><span class="k">Цена с НДС 5%</span><b class="mono">558 600 ₽</b><small>3 500 ₽/м² без НДС</small></div>
+    <div><span class="k">Срок</span><b class="mono">07.12 → 30.01</b><small>запаса в графике нет</small></div>
+  </section>
+
+  <section class="sheet">
+    <h2>Кто отвечает</h2>
+    <div class="people">
+      <div class="person c-us">
+        <span class="tag">Ходосов · Строй Онлайн</span>
+        <h3>Руководитель проекта, техническая часть</h3>
+        <ul>
+          <li>Лазерное сканирование 592 м² и обмерный план</li>
+          <li>Чертит планировку по идее дизайнера</li>
+          <li>Схемы мебели и освещения, развёртки, площади</li>
+          <li>Смежники, сборка и выпуск альбома</li>
+          <li>3D-тур и дополненная реальность</li>
+          <li>Проверка работ дизайнера перед отправкой заказчику</li>
+        </ul>
+        <p class="note">Кого привлекает внутри своих работ, решает сам.</p>
+      </div>
+      <div class="person c-des">
+        <span class="tag">Аристов · партнёр</span>
+        <h3>Заказчик и дизайнеры</h3>
+        <ul>
+          <li>Всё общение с заказчиком: отправка материалов, сбор замечаний, согласования</li>
+          <li>Всё общение с дизайнерами</li>
+          <li>Решает, как дизайнер взаимодействует с заказчиком</li>
+          <li>Даёт данные для договора с дизайнером (см. открытые вопросы)</li>
+        </ul>
+      </div>
+      <div class="person c-des">
+        <span class="tag">Дизайнер · подряд</span>
+        <h3>Творческая часть</h3>
+        <ul>
+          <li>Идея планировки (этап 2)</li>
+          <li>Концепция (этап 3)</li>
+          <li>Подбор отделки, цветов и мебели (этапы 4–5)</li>
+          <li>Предварительные и финальные визуализации (этапы 6, 8)</li>
+          <li>Модель по слоям для 3D-тура</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet">
+    <div style="display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;justify-content:space-between">
+      <h2>График</h2>
+      <div class="legend">
+        <span class="tag c-us">Строй Онлайн</span>
+        <span class="tag c-des">Дизайнер</span>
+        <span class="tag c-mkt">3D-тур и AR</span>
+        <span class="tag c-money">Деньги</span>
+        <span class="tag c-rev">Согласование заказчиком, 3 р.д.</span>
+        <span>пунктир — наш запасной день на проверку</span>
+      </div>
+    </div>
+    <div class="gantt-scroll"><div class="gantt" id="gantt"></div></div>
+    <p class="note">Серые столбцы — выходные и праздники 31.12.2026–08.01.2027. Красная линия — окончание по договору, 30.01.2027.</p>
+  </section>
+
+  <section class="sheet">
+    <h2>Этапы договора и внутренние сроки</h2>
+    <p class="note">Дизайнер сдаёт нам на 1 рабочий день раньше срока перед заказчиком. В этот день Ходосов проверяет и доводит материал, Аристов отправляет заказчику.</p>
+    <div class="tscroll"><table>
+      <thead><tr><th>№</th><th>Этап</th><th>Кто</th><th>Дизайнер сдаёт нам</th><th>Заказчику, по договору</th><th>Согласование до</th><th class="num">Стоимость, ₽</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Обмеры, лазерное сканирование</td><td><span class="tag c-us">Ходосов</span></td><td class="d">—</td><td class="d">07.12–11.12</td><td class="d">—</td><td class="num">27 930</td></tr>
+        <tr><td>2</td><td>Планировочное решение</td><td><span class="tag c-joint">Дизайнер → Ходосов</span></td><td class="d">идея 10.12</td><td class="d">09.12–14.12</td><td class="d">17.12</td><td class="num">72 618</td></tr>
+        <tr><td>3</td><td>Концепция</td><td><span class="tag c-des">Дизайнер</span></td><td class="d">23.12</td><td class="d">18.12–24.12</td><td class="d">29.12</td><td class="num">100 548</td></tr>
+        <tr><td>4</td><td>Отделка и цвет</td><td><span class="tag c-des">Дизайнер</span></td><td class="d">13.01</td><td class="d">30.12–14.01</td><td class="d">19.01</td><td class="num">27 930</td></tr>
+        <tr><td>5</td><td>Мебель, предметы интерьера, декор</td><td><span class="tag c-des">Дизайнер</span></td><td class="d">13.01</td><td class="d">30.12–14.01</td><td class="d">19.01</td><td class="num">55 860</td></tr>
+        <tr><td>6</td><td>Предварительные визуализации</td><td><span class="tag c-des">Дизайнер</span></td><td class="d">12.01</td><td class="d">30.12–13.01</td><td class="d">18.01</td><td class="num">55 860</td></tr>
+        <tr><td>7</td><td>Схемы мебели и освещения, развёртки</td><td><span class="tag c-us">Ходосов</span></td><td class="d">—</td><td class="d">20.01–25.01</td><td class="d">28.01</td><td class="num">39 102</td></tr>
+        <tr><td>8</td><td>Финальные визуализации</td><td><span class="tag c-des">Дизайнер</span></td><td class="d">22.01</td><td class="d">20.01–25.01</td><td class="d">28.01</td><td class="num">139 650</td></tr>
+        <tr><td>9</td><td>Смежные специалисты</td><td><span class="tag c-us">Ходосов</span></td><td class="d">—</td><td class="d">20.01–22.01</td><td class="d">—</td><td class="num">11 172</td></tr>
+        <tr><td>10</td><td>Выпуск альбома</td><td><span class="tag c-us">Ходосов</span></td><td class="d">—</td><td class="d">29.01</td><td class="d">—</td><td class="num">27 930</td></tr>
+        <tr class="total"><td></td><td>Итого</td><td></td><td></td><td class="d">до 30.01.2027</td><td></td><td class="num">558 600</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Творческие этапы (3, 4, 5, 6, 8) стоят в договоре с заказчиком 379 848 ₽, наши (1, 7, 9, 10) — 106 134 ₽, планировка (этап 2, совместно) — 72 618 ₽.</p>
+  </section>
+
+  <section class="sheet">
+    <h2>Деньги: как не уйти в минус</h2>
+    <p class="rule">Дизайнеру платим за этап только после того, как заказчик этот этап утвердил и деньги за него уже у нас. Сумма, выплаченная дизайнеру, в любой момент не больше стоимости принятых заказчиком этапов.</p>
+    <div class="tscroll"><table>
+      <thead><tr><th>Когда</th><th>Событие</th><th class="num">Получено от заказчика</th><th class="num">Принято этапов на</th><th>Можно платить дизайнеру</th></tr></thead>
+      <tbody>
+        <tr><td class="d">03.12</td><td>Подписание договора</td><td class="num">0</td><td class="num">0</td><td>Ничего, если не решим иначе по авансу (вопрос 2)</td></tr>
+        <tr><td class="d">07.12</td><td>Выезд на сканирование до аванса</td><td class="num">0</td><td class="num">0</td><td>Расходы на выезд — наши</td></tr>
+        <tr><td class="d">до 10.12</td><td>Аванс 50%</td><td class="num">279 300</td><td class="num">0</td><td>—</td></tr>
+        <tr><td class="d">17.12</td><td>Утверждены этапы 1–2</td><td class="num">279 300</td><td class="num">100 548</td><td>Доля за идею планировки</td></tr>
+        <tr><td class="d">29.12</td><td>Утверждена концепция</td><td class="num">279 300</td><td class="num">201 096</td><td>За концепцию</td></tr>
+        <tr><td class="d">20.01–03.02</td><td>Промежуточный акт по этапам 1–6, оплата 30%</td><td class="num">446 880</td><td class="num">340 776</td><td>За этапы 4–6, после поступления 30%</td></tr>
+        <tr><td class="d">29.01–12.02</td><td>Итоговый акт, оплата 20%</td><td class="num">558 600</td><td class="num">558 600</td><td>За финальные визуализации, после поступления 20%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Сроки оплат по договору: аванс в течение 5 р.д. после подписания; заказчик рассматривает акт до 5 р.д., затем ещё до 5 р.д. на оплату. Отсюда диапазоны дат.</p>
+  </section>
+
+  <section class="cols">
+    <div class="sheet">
+      <h2>Договор с дизайнером</h2>
+      <p class="note">Заключает ООО «Строй Онлайн». Подписать до 08.12, чтобы дизайнер начал идею планировки 09.12.</p>
+      <ul class="checks">
+        <li>Этапы, лимиты вариантов и кругов правок — зеркально договору с заказчиком</li>
+        <li>Сроки — на 1 рабочий день короче наших (таблица этапов выше)</li>
+        <li>Оплата этапа — после утверждения заказчиком и поступления денег к нам</li>
+        <li>Исходники передаются нам после каждого этапа: 3D-модель, сцены визуализаций, файлы подбора</li>
+        <li>Модель строится по слоям для 3D-тура: перегородки, отделка, мебель, светильники, шторы и текстиль, декор</li>
+        <li>Исключительные права на результат переходят к Строй Онлайн</li>
+        <li>Неустойка за просрочку не ниже нашей перед заказчиком, право удержать её из оплаты</li>
+        <li>Право отказаться от договора при просрочке больше 5 р.д., возврат аванса</li>
+      </ul>
+    </div>
+    <div class="sheet">
+      <h2>Рабочий чат в Telegram</h2>
+      <p class="note">Создать 03.12, в день подписания. Отдельный чат по проекту для подрядчиков.</p>
+      <ul class="checks">
+        <li>Участники: Ходосов, Аристов, дизайнер</li>
+        <li>Заказчика в этом чате нет, с ним Аристов общается отдельно</li>
+        <li>Решение считается принятым, только если оно записано в чате</li>
+        <li>Все файлы передаются через чат: так у нас остаётся каждая версия</li>
+        <li>Замечания заказчика Аристов переносит в чат одним сводным списком на каждый круг правок</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sheet">
+    <h2>3D-тур и дополненная реальность</h2>
+    <p class="lede">Бесплатный бонус для заказчика на этапе дизайна. Делаем сами, ответственный Ходосов. Заказчик смотрит текущее состояние помещений и включает поверх него проектные слои по одному: например, только текущая ситуация и проектные светильники, или только текущая ситуация и шторы.</p>
+    <div class="layers" aria-label="Проектные слои"><span>Перегородки</span><span>Отделка</span><span>Мебель</span><span>Светильники</span><span>Шторы и текстиль</span><span>Декор</span></div>
+    <div class="cols">
+      <ol class="steps">
+        <li><span class="d">07.12</span><span>Сканирование 592 м² вместе с панорамами для тура</span></li>
+        <li><span class="d">08.12</span><span>Выбор сервиса: 360-for-you или IFCTour. Оплата подписки на год, до декабря 2027</span></li>
+        <li><span class="d">15.12</span><span>Внутренний срок: заказчик получает тур текущей ситуации</span></li>
+        <li><span class="d">с 18.12</span><span>Слой перегородок и планировки после утверждения этапа 2</span></li>
+        <li><span class="d">20–28.01</span><span>Слои отделки, мебели, светильников, штор и декора после утверждения этапов 4–5</span></li>
+        <li><span class="d">29.01</span><span>Полная версия тура и AR вместе с альбомом</span></li>
+      </ol>
+      <div class="risk">
+        <div><b>Вне акта и сроков договора.</b> Тур не входит в объём услуг, поэтому задержка тура не становится нашей просрочкой перед заказчиком.</div>
+        <div><b>Только просмотр.</b> Заказчик получает доступ к туру. 3D-модель и облако точек не передаём (п. 1.4 договора).</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cols">
+    <div class="sheet">
+      <h2>Открытые вопросы к Аристову</h2>
+      <div>
+        <div class="q"><span class="n">1</span><span>Статус дизайнера: самозанятый, ИП или ООО. От этого зависят договор и закрывающие документы.</span><span class="who">Аристов</span></div>
+        <div class="q"><span class="n">2</span><span>Стоимость работ дизайнера: фикс, ставка за м² или доля от 558 600 ₽. Нужен ли аванс и какой. Предлагаем 0 или не больше 10% первого этапа.</span><span class="who">Аристов</span></div>
+        <div class="q"><span class="n">3</span><span>В какой программе работает дизайнер. Нужно, чтобы понять, как получить модель по слоям для 3D-тура.</span><span class="who">Аристов</span></div>
+        <div class="q"><span class="n">4</span><span>Как дизайнер взаимодействует с заказчиком: только через Аристова или участвует во встречах.</span><span class="who">Аристов</span></div>
+      </div>
+    </div>
+    <div class="sheet">
+      <h2>Риски</h2>
+      <div class="risk">
+        <div><b>Нет запаса по сроку.</b> Любая задержка согласования заказчиком сдвигает окончание. Сдвиг оформляем по пп. 3.2–3.4 договора, фиксируем в переписке.</div>
+        <div><b>Праздники 31.12–08.01.</b> Подбор отделки и мебели идёт через праздники. Дизайнер должен подтвердить, что работает 30.12 и с 11.01.</div>
+        <div><b>Сканирование до аванса.</b> Выезжаем 07.12, аванс может прийти до 10.12. Если заказчик не заплатит, расходы на выезд остаются на нас.</div>
+        <div><b>Дизайнер и исходники.</b> Если дизайнер уйдёт, без исходников этапы не доделать. Поэтому передача исходников после каждого этапа обязательна.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>Подготовлено 02.12.2026 для ООО «Строй Онлайн». Даты — ориентир при старте 07.12.2026 и согласованиях заказчиком в течение 3 рабочих дней.</footer>
+</div>
+
+<script>
+(function(){
+  var START=new Date(2026,11,3), END=new Date(2027,1,12);
+  var HOL={"2026-12-31":1}; for(var d=1;d<=8;d++) HOL["2027-01-0"+d]=1;
+  var MONTHS=["январь","февраль","март","апрель","май","июнь","июль","август","сентябрь","октябрь","ноябрь","декабрь"];
+  function key(dt){return dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0")}
+  function off(dt){return dt.getDay()===0||dt.getDay()===6||HOL[key(dt)]}
+  var days=[]; for(var x=new Date(START);x<=END;x.setDate(x.getDate()+1)) days.push(new Date(x));
+  function idx(s){var p=s.split(".");var dt=new Date(+p[2],+p[1]-1,+p[0]);return Math.round((dt-START)/864e5)}
+  var DAY=15;
+  // rows: [label, segments [[from,to,kind,class]], group?]
+  var R=[
+    ["Договоры и деньги",null],
+    ["Подписание договора",[["03.12.2026",null,"ms","c-us"]]],
+    ["Договор с дизайнером, чат",[["03.12.2026","08.12.2026","bar","c-des"]]],
+    ["Аванс 50% · 279 300 ₽",[["10.12.2026",null,"ms","c-money"]]],
+    ["Акт 1–6, оплата 30%",[["20.01.2027","03.02.2027","chk","c-money"],["03.02.2027",null,"ms","c-money"]]],
+    ["Итоговый акт, оплата 20%",[["29.01.2027","12.02.2027","chk","c-money"],["12.02.2027",null,"ms","c-money"]]],
+    ["Этапы дизайн-проекта",null],
+    ["1 · Обмеры, сканирование",[["07.12.2026","11.12.2026","bar","c-us"]]],
+    ["2 · Планировка",[["09.12.2026","10.12.2026","bar","c-des"],["11.12.2026","14.12.2026","bar","c-us"],["15.12.2026","17.12.2026","rev","c-rev"]]],
+    ["3 · Концепция",[["18.12.2026","23.12.2026","bar","c-des"],["24.12.2026","24.12.2026","chk","c-us"],["25.12.2026","29.12.2026","rev","c-rev"]]],
+    ["4 · Отделка и цвет",[["30.12.2026","13.01.2027","bar","c-des"],["14.01.2027","14.01.2027","chk","c-us"],["15.01.2027","19.01.2027","rev","c-rev"]]],
+    ["5 · Мебель и декор",[["30.12.2026","13.01.2027","bar","c-des"],["14.01.2027","14.01.2027","chk","c-us"],["15.01.2027","19.01.2027","rev","c-rev"]]],
+    ["6 · Предв. визуализации",[["30.12.2026","12.01.2027","bar","c-des"],["13.01.2027","13.01.2027","chk","c-us"],["14.01.2027","18.01.2027","rev","c-rev"]]],
+    ["7 · Схемы, развёртки",[["20.01.2027","25.01.2027","bar","c-us"],["26.01.2027","28.01.2027","rev","c-rev"]]],
+    ["8 · Финальные визуализации",[["20.01.2027","22.01.2027","bar","c-des"],["25.01.2027","25.01.2027","chk","c-us"],["26.01.2027","28.01.2027","rev","c-rev"]]],
+    ["9 · Смежники",[["20.01.2027","22.01.2027","bar","c-us"]]],
+    ["10 · Альбом",[["29.01.2027","29.01.2027","bar","c-us"]]],
+    ["3D-тур и AR",null],
+    ["Сканирование с панорамами",[["07.12.2026",null,"ms","c-mkt"]]],
+    ["Выбор сервиса, подписка",[["08.12.2026",null,"ms","c-mkt"]]],
+    ["Тур текущей ситуации",[["08.12.2026","15.12.2026","bar","c-mkt"]]],
+    ["Слой планировки",[["18.12.2026","24.12.2026","bar","c-mkt"]]],
+    ["Слои отделки, мебели, света",[["20.01.2027","28.01.2027","bar","c-mkt"]]],
+    ["Полная версия тура и AR",[["29.01.2027",null,"ms","c-mkt"]]]
+  ];
+  var g=document.getElementById("gantt"), W=days.length*DAY;
+  function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e}
+  function calLayer(){var c=el("div","cal");days.forEach(function(d){var i=el("i",(off(d)?"off":"")+(d.getDay()===1?" mon":""));c.appendChild(i)});return c}
+  // header
+  var hl=el("div","g-label g-head","Дата");g.appendChild(hl);
+  var ht=el("div","g-track g-head");ht.style.width=W+"px";
+  var dh=el("div","dhead");days.forEach(function(d){dh.appendChild(el("span",off(d)?"off":"",String(d.getDate())))});ht.appendChild(dh);
+  var lastM=-1;days.forEach(function(d,i){if(d.getMonth()!==lastM){lastM=d.getMonth();var m=el("span","mhead",MONTHS[d.getMonth()]+" "+d.getFullYear());m.style.left=(i*DAY+4)+"px";ht.appendChild(m)}});
+  g.appendChild(ht);
+  var endX=idx("30.01.2027")*DAY+DAY;
+  R.forEach(function(r){
+    var isG=!r[1];
+    var lab=el("div","g-label"+(isG?" grp":""),r[0]);lab.title=r[0];g.appendChild(lab);
+    var tr=el("div","g-track"+(isG?" grp":""));tr.style.width=W+"px";
+    if(!isG){tr.appendChild(calLayer());
+      r[1].forEach(function(s){
+        var a=idx(s[0]);
+        if(s[2]==="ms"){var m=el("div","ms "+s[3]);m.style.left=(a*DAY)+"px";m.title=r[0]+": "+s[0];tr.appendChild(m);return}
+        var b=idx(s[1]);var bar=el("div","bar "+(s[2]==="rev"?"rev":s[2]==="chk"?"chk":"")+" "+s[3]);
+        bar.style.left=(a*DAY+1)+"px";bar.style.width=((b-a+1)*DAY-2)+"px";bar.title=r[0]+": "+s[0]+" – "+s[1];tr.appendChild(bar)});
+    }
+    var e=el("div","endline");e.style.left=endX+"px";tr.appendChild(e);
+    g.appendChild(tr);
+  });
+})();
+</script>
+
+</body>
+</html>
