@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Ленинский пр., 101 · принципиальные решения: предложения и вопросы (выпуск 2)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{
+  --navy:#1a2b4a; --navy-2:#243a62; --amber:#f5a800; --amber-soft:#fff4d6;
+  --ground:#f4f2ec; --surface:#fff; --ink:#20252e; --muted:#667085; --line:#e2ded3; --soft:#f8f7f3;
+  --ss:#2f6fb3; --eom:#d9822b; --spz:#c8323c; --ok:#23845a; --ok-soft:#e6f4ec;
+  --r:10px; --ease:cubic-bezier(.16,1,.3,1);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--ground);color:var(--ink);font:15.5px/1.55 "Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;
+  padding-bottom:96px}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+h1,h2{font-family:Unbounded,"Golos Text",sans-serif;font-weight:600;letter-spacing:-.01em}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+a{color:var(--navy-2)}
+
+/* ---------- шапка ---------- */
+.top{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.top::before{content:"";position:absolute;inset:0;opacity:.09;
+  background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);
+  background-size:24px 24px}
+.top .wrap{position:relative;padding-top:34px;padding-bottom:30px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:#c9d6ec}
+.eyebrow::before{content:"";width:22px;height:3px;background:var(--amber);border-radius:2px}
+.top h1{font-size:clamp(24px,4.2vw,38px);line-height:1.15;margin:14px 0 12px;max-width:760px}
+.top h1 em{font-style:normal;color:var(--amber)}
+.lede{max-width:720px;color:#dbe4f3;margin:0}
+.passport{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.14);border-radius:var(--r);overflow:hidden;margin-top:24px}
+.passport div{background:var(--navy);padding:12px 14px}
+.passport .k{display:block;font-size:12px;color:#9fb2d3}
+.passport b{display:block;font-size:17px;margin-top:2px}
+.passport small{color:#9fb2d3;font-size:12.5px}
+
+/* ---------- секции ---------- */
+section.sheet{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 24px;margin:22px 0;
+  box-shadow:0 1px 0 rgba(26,43,74,.04),0 10px 30px -18px rgba(26,43,74,.25)}
+.sec-head{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.sec-head .n{font-family:Unbounded,sans-serif;font-size:13px;color:var(--navy);background:var(--amber);border-radius:6px;padding:3px 8px}
+section.sheet h2{font-size:clamp(19px,2.6vw,24px);margin:0}
+.intro{color:var(--muted);margin:6px 0 18px;max-width:780px}
+.note{color:var(--muted);font-size:13.5px}
+
+/* ---------- как работать с формой ---------- */
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:4px}
+.how div{background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;font-size:14px}
+.how b{display:block;font-size:14.5px;margin-bottom:2px}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.who label{font-size:13px;color:var(--muted);display:block}
+.who input{width:100%;margin-top:4px;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:#fff}
+.who input:focus,textarea:focus{outline:none;border-color:var(--navy-2);box-shadow:0 0 0 3px rgba(36,58,98,.14)}
+
+/* ---------- схемы ---------- */
+.figure{border:1px solid var(--line);border-radius:12px;background:
+  linear-gradient(rgba(26,43,74,.045) 1px,transparent 1px) 0 0/16px 16px,
+  linear-gradient(90deg,rgba(26,43,74,.045) 1px,transparent 1px) 0 0/16px 16px,#fbfbf9;padding:10px}
+.figure svg{display:block;width:100%;height:auto}
+.fig-cap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:8px 2px 0}
+.legend{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 18px}
+.legend li{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;font-size:14px}
+.legend .c{width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font:600 12px/24px "JetBrains Mono",monospace;text-align:center}
+.legend b{font-weight:600}
+.k-ss{color:var(--ss)} .k-eom{color:var(--eom)} .k-spz{color:var(--spz)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 28px -18px rgba(26,43,74,.45)}
+.card .figure{border:0;border-radius:0;border-bottom:1px solid var(--line)}
+.card .txt{padding:14px 16px 16px}
+.card .tag{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;border-radius:5px;padding:2px 7px;margin-bottom:6px}
+.card h3{margin:0 0 6px;font-size:16.5px}
+.card p{margin:0 0 6px;font-size:14px}
+.card ul{margin:0;padding-left:18px;font-size:14px}
+.tag.ss{background:#e3eefa;color:var(--ss)} .tag.eom{background:#fbeedf;color:#a85a14} .tag.spz{background:#fae3e5;color:var(--spz)}
+.norm{margin-top:18px;border-left:4px solid var(--spz);background:#fdf3f3;border-radius:0 10px 10px 0;padding:12px 16px;font-size:14.5px}
+.norm b{color:var(--spz)}
+
+/* ---------- пункты ---------- */
+.items{display:flex;flex-direction:column;gap:14px}
+.item{border:1.5px solid var(--line);border-radius:12px;background:#fff;padding:16px 18px;position:relative;
+  transition:border-color .25s,background .25s}
+.item::before{content:"";position:absolute;left:-1.5px;top:14px;bottom:14px;width:4px;border-radius:0 4px 4px 0;background:var(--line);transition:background .25s}
+.item.is-ok{border-color:#b9dfca;background:linear-gradient(180deg,var(--ok-soft),#fff 70%)}
+.item.is-ok::before{background:var(--ok)}
+.item.is-comment:not(.is-ok)::before{background:var(--amber)}
+.item-head{display:flex;gap:12px;align-items:flex-start}
+.item-head .id{flex:none;font:600 13px/1 "JetBrains Mono",monospace;color:var(--navy);background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:6px 8px;margin-top:1px}
+.item-head h3{margin:0;font-size:16.5px;line-height:1.35;flex:1}
+.item-head .floor{flex:none;font-size:12px;color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:3px 7px;white-space:nowrap}
+.item .q{margin:8px 0 0}
+.item .q ul{margin:4px 0 0;padding-left:20px}
+.prop{margin-top:10px;background:var(--amber-soft);border-radius:8px;padding:10px 12px;font-size:14.5px}
+.prop b{color:#8a5c00}
+.why{margin-top:8px;font-size:13.5px;color:var(--muted)}
+.why b{color:var(--ink);font-weight:500}
+.answer{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.okbox{position:relative;display:inline-flex;align-items:center;gap:9px;cursor:pointer;user-select:none;
+  border:1.5px solid var(--line);border-radius:999px;padding:8px 14px 8px 10px;font-weight:600;font-size:14px;background:#fff;
+  transition:all .2s var(--ease);white-space:nowrap}
+.okbox:hover{border-color:var(--ok)}
+.okbox input{position:absolute;opacity:0;pointer-events:none}
+.okbox .tick{width:20px;height:20px;border-radius:50%;border:2px solid #b8c0cc;display:grid;place-items:center;transition:all .2s var(--ease)}
+.okbox .tick svg{width:12px;height:12px;stroke:#fff;stroke-width:3;fill:none;opacity:0;transform:scale(.4);transition:all .25s var(--ease)}
+.okbox input:checked + .tick{background:var(--ok);border-color:var(--ok)}
+.okbox input:checked + .tick svg{opacity:1;transform:none}
+.okbox:has(input:checked){background:var(--ok);border-color:var(--ok);color:#fff}
+.okbox:has(input:checked) .tick{border-color:#fff}
+.okbox input:focus-visible + .tick{box-shadow:0 0 0 3px rgba(35,132,90,.3)}
+textarea{width:100%;min-height:42px;resize:vertical;font:inherit;font-size:14.5px;line-height:1.45;padding:9px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--soft)}
+textarea:focus{background:#fff}
+
+/* ---------- таблица этажей ---------- */
+.tscroll{overflow-x:auto;margin:0 -4px}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:680px}
+th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600;background:var(--soft)}
+td.fl{font-weight:600;white-space:nowrap}
+td.refs a{font:600 12px "JetBrains Mono",monospace;text-decoration:none;background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 5px;margin-right:4px;color:var(--navy)}
+.later{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--navy);background:#e8edf6;border-radius:6px;padding:3px 8px;white-space:nowrap}
+.later::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--amber)}
+.goal{margin-top:18px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;background:var(--navy);color:#fff;border-radius:12px;padding:16px 18px}
+.goal .big{font-family:Unbounded,sans-serif;font-size:28px;color:var(--amber);line-height:1}
+.goal p{margin:0;color:#dbe4f3}
+
+/* ---------- нижняя панель ---------- */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(26,43,74,.97);backdrop-filter:blur(6px);color:#fff;
+  padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px))}
+.bar .in{max-width:980px;margin:0 auto;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.prog{flex:1;min-width:200px}
+.prog .t{font-size:13.5px;color:#dbe4f3}
+.prog .t b{color:#fff}
+.track{height:6px;border-radius:6px;background:rgba(255,255,255,.15);margin-top:6px;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ok),#46c486);border-radius:6px;transition:width .5s var(--ease)}
+.btn{font:600 14px "Golos Text",sans-serif;border-radius:9px;padding:10px 16px;cursor:pointer;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;transition:all .2s var(--ease)}
+.btn:hover{background:rgba(255,255,255,.1)}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--amber);border-color:var(--amber);color:var(--navy)}
+.btn.primary:hover{background:#ffbb24}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.status{width:100%;font-size:13px;color:#ffd77a;min-height:0}
+.status:empty{display:none}
+
+footer{color:var(--muted);font-size:13px;padding:10px 0 30px}
+
+@media (max-width:820px){
+  .cards{grid-template-columns:1fr}
+  .who{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  section.sheet{padding:20px 16px}
+  .answer{grid-template-columns:1fr}
+  .item-head{flex-wrap:wrap}
+  .item-head .floor{order:3}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  section.sheet{box-shadow:none;break-inside:auto}
+  .item{break-inside:avoid}
+  .top{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+.settled{margin:0 0 18px;padding:12px 14px;background:var(--ok-soft);border-radius:8px;font-size:14px;max-width:780px}
+.settled b{color:var(--ok)}
+.settled ul{margin:6px 0 0;padding-left:20px}
+.kind{flex:none;font-size:11.5px;font-weight:600;letter-spacing:.02em;border-radius:6px;padding:3px 7px;margin-top:3px;white-space:nowrap}
+.kind.p{background:var(--amber-soft);color:#8a5c00}
+.kind.v{background:#e8eef8;color:var(--ss)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <span class="eyebrow">ООО «Строй Онлайн» → ООО «СР Групп» · на согласование · выпуск 2</span>
+    <h1>Ленинский пр., 101: <em>принципиальные решения</em> — предложения и вопросы</h1>
+    <p class="lede">Главные решения по системам, которые нужны до начала проектирования. Лотки согласовали в первом выпуске, спасибо.
+      По каждому пункту отметьте «Согласовано» или напишите ответ, затем нажмите «Отправить ответы» внизу страницы.</p>
+    <div class="passport" aria-label="Ключевые параметры">
+      <div><span class="k">Объект</span><b>Учебно-лабораторный корпус</b><small>Ленинский пр., 101, лит. А</small></div>
+      <div><span class="k">Пунктов</span><b class="mono">26</b><small>предложения и вопросы</small></div>
+      <div><span class="k">Выпуск 1 — лотки</span><b class="mono">согласован</b><small>04.12.2026</small></div>
+      <div><span class="k">Просим ответить</span><b class="mono">до 10.12.2026</b><small>можно частями</small></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="sheet" aria-labelledby="h-how">
+  <div class="sec-head"><h2 id="h-how">Как заполнять</h2></div>
+  <div class="how">
+    <div><b>Предложение</b>Если согласны, нажмите зелёную кнопку. Если нет — напишите, как надо.</div>
+    <div><b>Вопрос</b>Напишите ответ в поле. Если передадите документ — отметьте «Передадим».</div>
+    <div><b>Сохраняется само</b>Ответы хранятся в этом браузере. Можно закрыть страницу и вернуться позже.</div>
+    <div><b>Отправка</b>Кнопка «Отправить ответы» внизу. Можно отправлять несколько раз, мы берём последнюю версию.</div>
+  </div>
+  <div class="who">
+    <label>Кто заполняет — ФИО<input id="f-name" autocomplete="name" placeholder="Например: Иванов Иван Иванович"></label>
+    <label>Должность, организация<input id="f-role" autocomplete="organization-title" placeholder="Например: главный инженер, ООО «СР Групп»"></label>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-s1">
+  <div class="sec-head"><span class="n">1</span><h2 id="h-s1">Общие решения</h2></div>
+  <p class="intro">Кто и где работает с системами, как идём через зону сделанного ремонта.</p>
+  <div class="settled"><b>Уже решено:</b> Пристройку включаем в объём всех наших систем (подвал, 1 и 2 этажи).</div>
+  <div class="items">
+    <article class="item" data-id="1" data-title="ТЗ и требования к системам">
+      <div class="item-head"><span class="id">1</span><h3>ТЗ и требования к слаботочным системам и безопасности</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Есть ли ТЗ на слаботочные системы, требования ИТ-службы и службы безопасности? Категория объекта по антитеррористической защищённости, паспорт безопасности? Есть ли СТУ по пожарной безопасности?</div>
+      <div class="why"><b>Зачем:</b> в РД ссылки на «Приложение А», самого ТЗ нет. От категории зависят обязательные зоны видеонаблюдения, архив, СКУД и тревожная сигнализация.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Передадим</label><textarea rows="1" placeholder="Ответ или комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="2" data-title="Пост: АРМ всех систем">
+      <div class="item-head"><span class="id">2</span><h3>Рабочие места операторов на посту</h3><span class="kind p">Предложение</span><span class="floor">1 этаж</span></div>
+      <div class="prop"><b>Предлагаем:</b> на посту, где сейчас «Сириус», ставим рабочие места охранной сигнализации, СКУД, видеонаблюдения и диспетчеризации (АСУД).</div>
+      <div class="q">Какой номер у помещения поста (в архитектуре пожарного поста нет)? Кто дежурит — своя охрана или ЧОП? Пост круглосуточный?</div>
+      <div class="why"><b>Зачем:</b> к посту сходятся магистрали всех систем.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="3" data-title="Транзит через зону сделанного ремонта">
+      <div class="item-head"><span class="id">3</span><h3>Трассы через вестибюль и зону ремонта 1–2 этажей</h3><span class="kind p">Предложение</span><span class="floor">1–2 эт., оси 1–16</span></div>
+      <div class="prop"><b>Предлагаем:</b> по возможности обходим эту зону. Где обойти нельзя — ведём за подвесным потолком в существующих лотках слаботочки и электрики.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="4" data-title="Проходки через перекрытия">
+      <div class="item-head"><span class="id">4</span><h3>Шахты и проходки для стояков</h3><span class="kind p">Предложение</span><span class="floor">все этажи</span></div>
+      <div class="prop"><b>Предлагаем:</b> в архитектуре шахт и проёмов под инженерию нет. Используем существующие проёмы, где их не хватает — делаем новые проходки с огнезащитой. Места уточним по сканированию.</div>
+      <div class="q">Есть ли перекрытия или стены, которые сверлить нельзя?</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-s2">
+  <div class="sec-head"><span class="n">2</span><h2 id="h-s2">Электроснабжение</h2></div>
+  <p class="intro">Нагрузки, которых нет в старом проекте ЭОМ, и стыки со смежными разделами.</p>
+  <div class="items">
+    <article class="item" data-id="5" data-title="Отопление и источник тепла">
+      <div class="item-head"><span class="id">5</span><h3>Отопление: что меняется и откуда тепло?</h3><span class="kind v">Вопрос</span><span class="floor">подвал</span></div>
+      <div class="q">Присланный раздел «ОВ2 — Отопление» оказался копией вентиляции, отопления в нём нет. Отопление при ремонте не меняется? Источник тепла — теплосеть или собственная котельная (в разделах написано по-разному)? Просим передать проекты ИТП 1–4 и котельной.</div>
+      <div class="why"><b>Зачем:</b> питание и автоматика ИТП, котельной, узлов учёта.</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+    <article class="item" data-id="6" data-title="Питание оборудования ВК и ОВ">
+      <div class="item-head"><span class="id">6</span><h3>Питание оборудования водопровода и вентиляции</h3><span class="kind p">Предложение</span></div>
+      <div class="prop"><b>Предлагаем:</b> питание оборудования, которого нет в старом проекте ЭОМ, закладываем сами по разделам ВК и ОВ: пожарные и повысительные насосные, электрозадвижки, дренажные насосы, обогрев воронок, вентсистемы ПВ12, ПВ13, П21, В30–В34, кондиционеры серверных.</div>
+      <div class="why"><b>Зачем:</b> в разделах ВК и ОВ нет заданий на электроснабжение, а в ЭОМ эти нагрузки не учтены.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="7" data-title="Оборудование лабораторий">
+      <div class="item-head"><span class="id">7</span><h3>Технологическое оборудование лабораторий</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Просим перечень оборудования лабораторий с мощностями. В старом проекте — 23 лабораторных щита, ≈227 кВт, без расшифровки.</div>
+      <div class="why"><b>Зачем:</b> нагрузки, сечения, щиты.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Передадим</label><textarea rows="1" placeholder="Ответ или комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="8" data-title="Освещение">
+      <div class="item-head"><span class="id">8</span><h3>Нормы и оборудование освещения</h3><span class="kind p">Предложение</span></div>
+      <div class="prop"><b>Предлагаем:</b> аудитории — 400 лк, доски — 500 лк с отдельными светильниками подсветки. Светильники «Световые Технологии» или аналоги. Управление выключателями, без DALI.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="9" data-title="Стояк канализации через электрощитовую">
+      <div class="item-head"><span class="id">9</span><h3>Канализация через электрощитовую 231</h3><span class="kind v">Вопрос</span><span class="floor">подвал, 2 этаж</span></div>
+      <div class="q">По разделу ВК стояк канализации К1-10 проходит через электрощитовую 231, а трубы идут вплотную к ГРЩ1 и ГРЩ2. ПУЭ (п. 7.1.29) это запрещает. Кто исправляет раздел ВК?</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-s3">
+  <div class="sec-head"><span class="n">3</span><h2 id="h-s3">Пожарная безопасность</h2></div>
+  <p class="intro">Тип СОУЭ, алгоритм срабатывания и защиту пространства за потолком определяем сами по нормам (СП 3.13130, СП 484.1311500).</p>
+  <div class="items">
+    <article class="item" data-id="10" data-title="Оповещатели как у ДОРАДО">
+      <div class="item-head"><span class="id">10</span><h3>Оповещатели — как в смонтированной системе</h3><span class="kind p">Предложение</span></div>
+      <div class="prop"><b>Предлагаем:</b> речевые оповещатели берём те же, что в смонтированной системе ДОРАДО (потолочные CS-610, настенные WP-06T), чтобы в здании была одна система.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="11" data-title="Управление противодымной вентиляцией">
+      <div class="item-head"><span class="id">11</span><h3>Управление противодымной вентиляцией</h3><span class="kind p">Предложение</span></div>
+      <div class="prop"><b>Предлагаем:</b> шкафов управления противодымными вентиляторами нет ни в одном разделе. Закладываем их и управление клапанами (168 шт.) в систему пожарной сигнализации.</div>
+      <div class="q">Кто передаст недостающие данные по вентиляции: тип приводов клапанов, расчёты систем ДУ5, ДУ6, ПД1–4?</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="12" data-title="Пуск пожарных насосов">
+      <div class="item-head"><span class="id">12</span><h3>Пуск пожарных насосов внутреннего водопровода</h3><span class="kind p">Предложение</span><span class="floor">подвал</span></div>
+      <div class="prop"><b>Предлагаем:</b> пуск насосов — автоматически (по падению давления и по сигналу пожарной сигнализации), дистанционно с поста и вручную в насосной. Электрозадвижки открываются вместе с пуском. Сигналы о пуске, работе и неисправности — на пост. Кнопки в шкафах пожарных кранов ставим, только если их потребуют нормы.</div>
+      <div class="why"><b>Зачем:</b> в разделе ВК алгоритм пуска не описан.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="13" data-title="Лифты">
+      <div class="item-head"><span class="id">13</span><h3>Лифты: сколько и где</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Лифты при ремонте не меняются. Сколько их, где машинные помещения и щиты управления?</div>
+      <div class="why"><b>Зачем:</b> сигналы от пожарной сигнализации на лифты, питание.</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+    <article class="item" data-id="14" data-title="Передача сигнала в пожарную часть">
+      <div class="item-head"><span class="id">14</span><h3>Передача сигнала о пожаре в пожарную часть</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Работает ли существующий прибор передачи сигнала (ЦАСПИ или другой)? Его сохраняем?</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-s4">
+  <div class="sec-head"><span class="n">4</span><h2 id="h-s4">Охрана, доступ, видеонаблюдение</h2></div>
+  <p class="intro">В старом проекте эти системы есть почти только на 1 этаже.</p>
+  <div class="settled"><b>Уже решено:</b> Расстановку и количество камер видеонаблюдения считаем согласованными.</div>
+  <div class="items">
+    <article class="item" data-id="15" data-title="Объём охранной сигнализации">
+      <div class="item-head"><span class="id">15</span><h3>Что охраняем</h3><span class="kind p">Предложение</span></div>
+      <div class="prop"><b>Предлагаем:</b> подвал целиком (окна, приямки), выходы и лестницы на всех этажах, выходы на кровлю, серверные и помещения с ценностями.</div>
+      <div class="q">Что ещё добавить?</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="16" data-title="Двери СКУД и турникеты">
+      <div class="item-head"><span class="id">16</span><h3>Какие двери оборудуем СКУД</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Просим перечень дверей под СКУД: по архитектуре 50 противопожарных и 60 наружных дверей. Нужны ли турникеты помимо двух существующих на входе у оси 8?</div>
+      <div class="why"><b>Зачем:</b> контроллеры, считыватели, трассы.</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+    <article class="item" data-id="17" data-title="Параметры СКУД">
+      <div class="item-head"><span class="id">17</span><h3>СКУД: карты, программа, база</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Тип пропусков (Mifare, EM-Marine)? Программа (Орион Про, Sigur, Parsec)? Нужна ли единая база с другими корпусами и учёт рабочего времени?</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+    <article class="item" data-id="18" data-title="Платформа видеонаблюдения">
+      <div class="item-head"><span class="id">18</span><h3>Платформа видеонаблюдения</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">«Сокол» / ВИПАКС — обязательная платформа университета? Или можно предложить другую систему из реестра российского ПО (камеры по ONVIF)?</div>
+      <div class="why"><b>Зачем:</b> другая платформа может заметно снизить стоимость.</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-s5">
+  <div class="sec-head"><span class="n">5</span><h2 id="h-s5">Сети, связь, информирование</h2></div>
+  <p class="intro">Сеть университета приходит оптикой в пом. 753, там главный узел.</p>
+  <div class="items">
+    <article class="item" data-id="19" data-title="Порты на рабочее место">
+      <div class="item-head"><span class="id">19</span><h3>Сколько розеток на рабочее место</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Один или два порта на рабочее место? Телефон — отдельной розеткой?</div>
+      <div class="why"><b>Зачем:</b> ≈1 300–1 400 портов, объём кабеля и ширина лотков.</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+    <article class="item" data-id="20" data-title="Оптика между узлами">
+      <div class="item-head"><span class="id">20</span><h3>Оптика от главного узла к этажным шкафам</h3><span class="kind p">Предложение</span></div>
+      <div class="prop"><b>Предлагаем:</b> звездой от пом. 753 к каждому этажному шкафу, одномодовый кабель на 8 волокон.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="21" data-title="Телефония">
+      <div class="item-head"><span class="id">21</span><h3>Телефония</h3><span class="kind p">Предложение</span></div>
+      <div class="prop"><b>Предлагаем:</b> IP-телефония с питанием телефонов от этажных коммутаторов (PoE).</div>
+      <div class="q">Есть ли в здании АТС или ввод городской связи, к которому подключаемся?</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="22" data-title="Wi-Fi">
+      <div class="item-head"><span class="id">22</span><h3>Wi-Fi: сплошное покрытие или точечно</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Нужно сплошное покрытие коридоров и аудиторий или точки только в отдельных помещениях? В старом проекте 13 точек.</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+    <article class="item" data-id="23" data-title="Видеоинформирование и часы">
+      <div class="item-head"><span class="id">23</span><h3>Табло, панели и часы</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Где и сколько информационных табло или панелей? Откуда контент? Нужны ли электронные часы и где?</div>
+      <div class="why"><b>Зачем:</b> в старом проекте схема информирования взята из чужого объекта.</div>
+      <div class="answer" style="grid-template-columns:1fr"><textarea rows="1" placeholder="Ваш ответ"></textarea></div>
+    </article>
+    <article class="item" data-id="24" data-title="Активное оборудование">
+      <div class="item-head"><span class="id">24</span><h3>Активное сетевое оборудование</h3><span class="kind p">Предложение</span></div>
+      <div class="prop"><b>Предлагаем:</b> активное оборудование закладываем мы. Одна сеть с разделением по VLAN для всех слаботочных систем.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-s6">
+  <div class="sec-head"><span class="n">6</span><h2 id="h-s6">Автоматика вентиляции и диспетчеризация</h2></div>
+  <p class="intro">Вентоборудование не закуплено, щиты автоматики идут в комплекте с установками.</p>
+  <div class="items">
+    <article class="item" data-id="25" data-title="Состав диспетчеризации">
+      <div class="item-head"><span class="id">25</span><h3>Что выводим в диспетчеризацию</h3><span class="kind v">Вопрос</span></div>
+      <div class="q">Подтвердите состав: вентиляция, учёт электроэнергии, ИТП, лифты, насосы и дренаж, датчики затопления, сигналы пожарной сигнализации. Есть ли у эксплуатации свой верхний уровень, требования к SCADA и производителю контроллеров?</div>
+      <div class="why"><b>Зачем:</b> объём АСУД и место сервера.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Ответ или комментарий"></textarea></div>
+    </article>
+    <article class="item" data-id="26" data-title="Блокировки приток — вытяжка">
+      <div class="item-head"><span class="id">26</span><h3>Блокировки приточных и вытяжных систем</h3><span class="kind p">Предложение</span></div>
+      <div class="prop"><b>Предлагаем:</b> блокировки «приток — вытяжка» делаем напрямую, сухими контактами между щитами, а не через диспетчеризацию.</div>
+      <div class="why"><b>Зачем:</b> вентиляция продолжит работать правильно при отказе диспетчеризации.</div>
+      <div class="answer"><label class="okbox"><input type="checkbox"><span class="tick"><svg viewBox="0 0 12 12"><polyline points="2,6.5 5,9 10,3"/></svg></span>Согласовано</label><textarea rows="1" placeholder="Комментарий"></textarea></div>
+    </article>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-free">
+  <div class="sec-head"><h2 id="h-free">Что ещё важно учесть</h2></div>
+  <div class="items">
+    <article class="item" data-id="Доп" data-title="Дополнительно">
+      <div class="answer" style="grid-template-columns:1fr;border:0;margin:0;padding:0"><textarea rows="3" placeholder="Любые замечания и пожелания, не вошедшие в пункты выше"></textarea></div>
+    </article>
+  </div>
+</section>
+
+<footer>ООО «Строй Онлайн» · проектирование и СМР слаботочных и электрических систем. Страница закрыта от поисковых систем.</footer>
+</main>
+
+<div class="bar" role="region" aria-label="Отправка ответов">
+  <div class="in">
+    <div class="prog"><div class="t" id="prog-t">Отмечено <b>0</b> из 0</div><div class="track"><i id="prog-i"></i></div></div>
+    <button class="btn" id="b-copy" type="button">Скопировать текстом</button>
+    <button class="btn primary" id="b-send" type="button">Отправить ответы</button>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  // Адрес веб-приложения Google Apps Script (развёртывание «Веб-приложение»).
+  // Пока пусто — кнопка «Отправить» копирует ответы в буфер обмена.
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycby7azb01pNudrZOvnZPQ-udztbZ7WnQWMV23bKRnxq9wI1OzsaEsT7rnGHAcWLx9uaZ/exec";
+  var FORM_ID = "SOU003-q2";
+  var STORE_KEY = "sou003-q2";
+  var MAX_COMMENT = 4000;
+
+  var items = Array.prototype.slice.call(document.querySelectorAll(".item"));
+  var nameEl = document.getElementById("f-name");
+  var roleEl = document.getElementById("f-role");
+  var statusEl = document.getElementById("status");
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; }
+  }
+  var state = load();
+  state.items = state.items || {};
+
+  function save() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
+    catch (e) { setStatus("Браузер не даёт сохранить ответы локально — отправьте их до закрытия страницы."); }
+  }
+  function setStatus(msg) { statusEl.textContent = msg; }
+
+  function grow(t) { t.style.height = "auto"; t.style.height = (t.scrollHeight + 2) + "px"; }
+
+  function paint(el) {
+    var cb = el.querySelector("input[type=checkbox]");
+    var ta = el.querySelector("textarea");
+    el.classList.toggle("is-ok", !!(cb && cb.checked));
+    el.classList.toggle("is-comment", !!(ta && ta.value.trim()));
+  }
+
+  items.forEach(function (el) {
+    var id = el.dataset.id;
+    el.id = "q-" + id;
+    var cb = el.querySelector("input[type=checkbox]");
+    var ta = el.querySelector("textarea");
+    var s = state.items[id] || {};
+    if (cb) {
+      cb.checked = !!s.ok;
+      cb.addEventListener("change", function () {
+        state.items[id] = Object.assign({}, state.items[id], { ok: cb.checked });
+        save(); paint(el); progress();
+      });
+    }
+    if (ta) {
+      ta.maxLength = MAX_COMMENT;
+      ta.value = s.comment || "";
+      ta.addEventListener("input", function () {
+        state.items[id] = Object.assign({}, state.items[id], { comment: ta.value });
+        save(); paint(el); progress(); grow(ta);
+      });
+      requestAnimationFrame(function () { grow(ta); });
+    }
+    paint(el);
+  });
+
+  nameEl.value = state.name || "";
+  roleEl.value = state.role || "";
+  nameEl.addEventListener("input", function () { state.name = nameEl.value; save(); });
+  roleEl.addEventListener("input", function () { state.role = roleEl.value; save(); });
+
+  var counted = items.filter(function (el) { return el.dataset.id !== "Доп"; });
+  function progress() {
+    var done = counted.filter(function (el) { return el.classList.contains("is-ok") || el.classList.contains("is-comment"); }).length;
+    var ok = counted.filter(function (el) { return el.classList.contains("is-ok"); }).length;
+    document.getElementById("prog-t").innerHTML =
+      "Отвечено <b>" + done + "</b> из " + counted.length + " · согласовано " + ok;
+    document.getElementById("prog-i").style.width = (counted.length ? done / counted.length * 100 : 0) + "%";
+  }
+  progress();
+
+  function collect() {
+    return items.map(function (el) {
+      var cb = el.querySelector("input[type=checkbox]");
+      var ta = el.querySelector("textarea");
+      var label = cb ? cb.parentNode.textContent.trim() : "";
+      return {
+        id: el.dataset.id,
+        title: el.dataset.title,
+        ok: !!(cb && cb.checked),
+        okLabel: label,
+        comment: ta ? ta.value.trim().slice(0, MAX_COMMENT) : ""
+      };
+    });
+  }
+
+  function stamp() {
+    var d = new Date();
+    function p(n) { return String(n).padStart(2, "0"); }
+    return p(d.getDate()) + "." + p(d.getMonth() + 1) + "." + d.getFullYear() + " " + p(d.getHours()) + ":" + p(d.getMinutes());
+  }
+
+  function toText() {
+    var lines = ["Ленинский пр., 101 — принципиальные решения (выпуск 2). Ответы заказчика",
+      "Заполнил: " + (nameEl.value.trim() || "—") + (roleEl.value.trim() ? ", " + roleEl.value.trim() : ""),
+      "Дата: " + stamp(), ""];
+    collect().forEach(function (it) {
+      if (!it.ok && !it.comment) { lines.push("№" + it.id + ". " + it.title + " — без ответа"); return; }
+      lines.push("№" + it.id + ". " + it.title + (it.ok ? " — " + it.okLabel.toUpperCase() : ""));
+      if (it.comment) lines.push("   Комментарий: " + it.comment.replace(/\n/g, "\n   "));
+    });
+    return lines.join("\n");
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (res, rej) {
+      var t = document.createElement("textarea");
+      t.value = text; t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select();
+      try { document.execCommand("copy") ? res() : rej(new Error("copy")); } catch (e) { rej(e); }
+      document.body.removeChild(t);
+    });
+  }
+
+  function doCopy(prefix) {
+    copyText(toText()).then(function () {
+      setStatus((prefix || "") + "Ответы скопированы. Вставьте их в общий чат проекта.");
+    }, function () {
+      setStatus("Не удалось скопировать автоматически. Выделите ответы вручную или распечатайте страницу (Ctrl+P).");
+    });
+  }
+
+  document.getElementById("b-copy").addEventListener("click", function () { doCopy(""); });
+
+  document.getElementById("b-send").addEventListener("click", function () {
+    if (!nameEl.value.trim()) {
+      setStatus("Укажите, пожалуйста, ФИО в начале страницы — и отправьте ещё раз.");
+      nameEl.focus(); nameEl.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    if (!ENDPOINT) { doCopy("Отправка напрямую пока не подключена. "); return; }
+    var btn = this;
+    btn.disabled = true; setStatus("Отправляем…");
+    var payload = {
+      form: FORM_ID, sentAt: new Date().toISOString(),
+      name: nameEl.value.trim().slice(0, 200), role: roleEl.value.trim().slice(0, 200),
+      items: collect()
+    };
+    fetch(ENDPOINT, {
+      method: "POST", mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    }).then(function () {
+      state.sentAt = stamp(); save();
+      setStatus("Отправлено " + state.sentAt + ". Спасибо! Можно дополнить ответы и отправить ещё раз.");
+    }).catch(function () {
+      doCopy("Не получилось отправить (нет связи?). ");
+    }).then(function () { btn.disabled = false; });
+  });
+
+  if (state.sentAt) setStatus("Последняя отправка: " + state.sentAt + ".");
+})();
+</script>
+</body>
+</html>
